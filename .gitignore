@@ -40,6 +40,8 @@ Desktop.ini
 # Database dumps and local runtime data
 *.log
 *.sqlite3
+*.db
+.meridian_pids.json
 mongo-data/
 backups/
 exports/
